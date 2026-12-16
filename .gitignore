@@ -1,0 +1,6 @@
+upload/app/config.php
+upload/data/*.sqlite*
+upload/data/attachments/
+upload/data/sessions/
+__pycache__/
+*.pyc
